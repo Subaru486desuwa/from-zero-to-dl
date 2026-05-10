@@ -1,0 +1,17 @@
+{
+  "id": "subaru486/s6e4-irrigation-xgb-full-fe-orderedte",
+  "title": "S6E4 Irrigation | XGB + Full FE + OrderedTE",
+  "code_file": "s6e4-irrigation-prediction.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "cdeotte/s6e4-the-original-dataset"
+  ],
+  "competition_sources": [
+    "playground-series-s6e4"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,58 @@
+# 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 数据集（按需下载，不进 repo）
+data/raw/
+data/external/
+*.zip
+*.tar.gz
+*.tar
+*.7z
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.rknn
+
+# 训练 / 推理输出
+runs/
+output/
+output_*/
+catboost_info/
+lightning_logs/
+mlruns/
+wandb/
+lora_output/
+checkpoints/
+
+# 大数据集（在各目录用 README 写下载链接代替）
+*.csv.large
+**/FashionMNIST/
+**/cifar-10-*/
+**/VOCdevkit/
+**/cifar-10-batches-py/
+**/california_house_price/
+**/classify-leaves/
+**/fra-eng/
+**/d2l-zh/
+
+# 日志
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Notebook outputs（commit 前用 nbstripout 清，但避免大 png embed 到 ipynb 里仍超限）
+# 不在 .gitignore 里强制 — 在 commit 前 nbstripout 处理
